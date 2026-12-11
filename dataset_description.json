@@ -1,0 +1,30 @@
+{
+  "Name": "An electromyography database for determining optimal electrode placement for gesture recognition",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Zhang, Yiling",
+    "Garcia Arias, Luis Felipe",
+    "Wang, Xueyi",
+    "Pruijm, Jasper",
+    "Roossien, Charlotte C.",
+    "Cao, Ming",
+    "Wilhelm, Elisabeth"
+  ],
+  "EthicsApprovals": [
+    "The Medical Ethics Review Board of the University Medical Center Groningen issued a waiver (M22.307087) for the study in accordance with the Dutch Medical Research Involving Human Subjects Act. The study was performed in accordance with the standards for research involving human subjects defined by the Declaration of Helsinki. All participants gave written informed consent prior to data collection."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-026-08111-4"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.34894/QRGIZQ",
+      "DOI": "10.34894/QRGIZQ",
+      "Version": "1.1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

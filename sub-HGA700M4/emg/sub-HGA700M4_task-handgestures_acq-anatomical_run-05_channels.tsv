@@ -1,0 +1,9 @@
+name	type	units	description	sampling_frequency	reference	target_muscle	status
+ECR_S5	EMG	uV	Forearm sEMG channel ECR_S5 (Delsys Trigno Avanti 4000 Hz, placement=anatomical, target=Extensor carpi radialis longus, upstream_tag=9)	4000	bipolar	Extensor carpi radialis longus	good
+ECU_S3	EMG	uV	Forearm sEMG channel ECU_S3 (Delsys Trigno Avanti 4000 Hz, placement=anatomical, target=Extensor carpi ulnaris, upstream_tag=10)	4000	bipolar	Extensor carpi ulnaris	good
+FCR_S1	EMG	uV	Forearm sEMG channel FCR_S1 (Delsys Trigno Avanti 4000 Hz, placement=anatomical, target=Flexor carpi radialis, upstream_tag=11)	4000	bipolar	Flexor carpi radialis	good
+FCU_S7	EMG	uV	Forearm sEMG channel FCU_S7 (Delsys Trigno Avanti 4000 Hz, placement=anatomical, target=Flexor carpi ulnaris, upstream_tag=12)	4000	bipolar	Flexor carpi ulnaris	good
+FDS_S4	EMG	uV	Forearm sEMG channel FDS_S4 (Delsys Trigno Quattro 2000 Hz, placement=anatomical, target=Flexor digitorum superficialis, upstream_tag=blue)	2000	bipolar	Flexor digitorum superficialis	good
+PTE_S2	EMG	uV	Forearm sEMG channel PTE_S2 (Delsys Trigno Quattro 2000 Hz, placement=anatomical, target=Pronator teres, upstream_tag=yellow)	2000	bipolar	Pronator teres	good
+SUP_S6	EMG	uV	Forearm sEMG channel SUP_S6 (Delsys Trigno Quattro 2000 Hz, placement=anatomical, target=Supinator, upstream_tag=green)	2000	bipolar	Supinator	good
+EDC_S8	EMG	uV	Forearm sEMG channel EDC_S8 (Delsys Trigno Quattro 2000 Hz, placement=anatomical, target=Extensor digitorum communis, upstream_tag=black)	2000	bipolar	Extensor digitorum communis	good

@@ -1,0 +1,24 @@
+{
+  "species": {
+    "Description": "Binomial species name of participant"
+  },
+  "sex": {
+    "Description": "Self-reported biological sex from upstream participants.xlsx",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "age": {
+    "Description": "Participant age in years from upstream participants.xlsx",
+    "Units": "years"
+  },
+  "handedness": {
+    "Description": "Dominant hand per Dutch Handedness Questionnaire (non-dominant hand was tested)",
+    "Levels": {
+      "R": "Right-handed",
+      "L": "Left-handed",
+      "A": "Ambidextrous"
+    }
+  }
+}

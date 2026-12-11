@@ -1,0 +1,9 @@
+name	type	units	description	sampling_frequency	reference	target_muscle	status
+S4	EMG	uV	Forearm sEMG channel S4 (Delsys Trigno Quattro 2000 Hz, placement=random, target=ForearmRing, upstream_tag=blue)	2000	bipolar	ForearmRing	good
+S2	EMG	uV	Forearm sEMG channel S2 (Delsys Trigno Quattro 2000 Hz, placement=random, target=ForearmRing, upstream_tag=yellow)	2000	bipolar	ForearmRing	good
+S6	EMG	uV	Forearm sEMG channel S6 (Delsys Trigno Quattro 2000 Hz, placement=random, target=ForearmRing, upstream_tag=green)	2000	bipolar	ForearmRing	good
+S8	EMG	uV	Forearm sEMG channel S8 (Delsys Trigno Quattro 2000 Hz, placement=random, target=ForearmRing, upstream_tag=black)	2000	bipolar	ForearmRing	good
+S5	EMG	uV	Forearm sEMG channel S5 (Delsys Trigno Avanti 4000 Hz, placement=random, target=ForearmRing, upstream_tag=1)	4000	bipolar	ForearmRing	good
+S3	EMG	uV	Forearm sEMG channel S3 (Delsys Trigno Avanti 4000 Hz, placement=random, target=ForearmRing, upstream_tag=2)	4000	bipolar	ForearmRing	good
+S1	EMG	uV	Forearm sEMG channel S1 (Delsys Trigno Avanti 4000 Hz, placement=random, target=ForearmRing, upstream_tag=3)	4000	bipolar	ForearmRing	good
+S7	EMG	uV	Forearm sEMG channel S7 (Delsys Trigno Avanti 4000 Hz, placement=random, target=ForearmRing, upstream_tag=4)	4000	bipolar	ForearmRing	good

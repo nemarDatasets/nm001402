@@ -1,0 +1,2 @@
+1.0.0 2026-12-11
+  - Initial BIDS-EMG 24-bit BDF conversion of 611 raw 8-channel forearm sEMG recordings (24.85 h, 62 participants) from DataverseNL doi:10.34894/QRGIZQ v1.1.

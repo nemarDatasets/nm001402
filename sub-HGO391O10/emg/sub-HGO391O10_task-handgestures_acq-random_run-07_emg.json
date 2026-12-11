@@ -1,0 +1,16 @@
+{
+  "TaskName": "handgestures",
+  "TaskDescription": "Non-dominant hand gesture recognition sequence 07 (random electrode placement: equidistant forearm circumference ring); 14 gestures each performed twice for 5 s per presentation.",
+  "SamplingFrequency": 4000.0,
+  "PowerLineFrequency": 50.0,
+  "EMGChannelCount": 8,
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Equidistant ring placement around forearm at 40% forearm length from elbow (4 Delsys Trigno Quattro electrodes at 2000 Hz interleaved with 4 Delsys Trigno Avanti sensors at 4000 Hz).",
+  "EMGReference": "bipolar",
+  "Manufacturer": "Delsys",
+  "ManufacturersModelName": "Trigno Avanti (4000 Hz) + Trigno Quattro (2000 Hz)",
+  "InstitutionName": "University of Groningen",
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 165.0,
+  "RecordingType": "continuous"
+}

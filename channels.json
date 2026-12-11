@@ -1,0 +1,8 @@
+{
+  "reference": {
+    "Description": "Bipolar wireless surface EMG electrode configuration"
+  },
+  "target_muscle": {
+    "Description": "Target forearm muscle (anatomical placement) or ForearmRing (equidistant ring placement)"
+  }
+}
