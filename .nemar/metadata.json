@@ -1,0 +1,118 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Zhang, Yiling": {
+      "orcid": "0000-0001-7739-2725",
+      "affiliations": [
+        {
+          "name": "University of Groningen"
+        }
+      ]
+    },
+    "Garcia Arias, Luis Felipe": {
+      "orcid": "0000-0003-4726-492X",
+      "affiliations": [
+        {
+          "name": "University of Groningen"
+        }
+      ]
+    },
+    "Wang, Xueyi": {
+      "orcid": "0000-0002-2094-5074"
+    },
+    "Pruijm, Jasper": {},
+    "Roossien, Charlotte C.": {
+      "orcid": "0000-0001-6489-6967",
+      "affiliations": [
+        {
+          "name": "University of Groningen"
+        }
+      ]
+    },
+    "Cao, Ming": {
+      "orcid": "0000-0001-5472-562X",
+      "affiliations": [
+        {
+          "name": "University of Groningen"
+        }
+      ]
+    },
+    "Wilhelm, Elisabeth": {
+      "orcid": "0000-0002-8625-804X",
+      "affiliations": [
+        {
+          "name": "University of Groningen"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.34894/QRGIZQ",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-026-08111-4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001402",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001402",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "An electromyography database for determining optimal electrode placement for gesture recognition",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "4.00 GB (613 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "Raw continuous 8-channel forearm surface electromyography (sEMG) recordings from 62 healthy adults performing 14 hand gestures and functional grips with the non-dominant hand. Each participant was recorded under two electrode placement schemes, anatomical placement over eight named forearm muscles and an equidistant ring around the forearm circumference, to support determining optimal electrode placement for gesture recognition. The data are converted to BIDS-EMG in 24-bit BDF format at native hardware sampling rates, with no resampling or software filtering.",
+  "methods_description": "sEMG was recorded with four Delsys Trigno Quattro channels at 2000 Hz and four Delsys Trigno Avanti channels at 4000 Hz. Participants performed 14 gestures and grips with the non-dominant hand under anatomical and equidistant (random) electrode placements. Upstream signals in mV were converted to uV and stored as BDF files without filtering.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "sEMG"
+    },
+    {
+      "term": "gesture recognition"
+    },
+    {
+      "term": "electrode placement"
+    },
+    {
+      "term": "forearm muscles"
+    },
+    {
+      "term": "hand gestures"
+    },
+    {
+      "term": "BIDS"
+    }
+  ],
+  "source_hash": "3430774f0ee05a7b218c9517f9fe980886f5e634cf62415ff55ed56b186b8c0f"
+}
