@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "An electromyography database for determining optimal electrode placement for gesture recognition",
+  "description": "Raw continuous 8-channel forearm surface electromyography (sEMG) recordings from 62 healthy adults performing 14 hand gestures and functional grips with the non-dominant hand. Two electrode placement schemes were compared: anatomical placement over eight named forearm muscles and an equidistant ring around the forearm circumference. The data are intended for determining optimal electrode placement for gesture recognition and are provided in BIDS-EMG format.",
+  "methods_description": "Eight sEMG channels were recorded with Delsys Trigno Quattro sensors (2000 Hz) and Trigno Avanti sensors (4000 Hz). Signals were stored at native sampling rates without resampling or software filtering, and were converted from mV to uV into 24-bit BDF files. Participants performed gestures under anatomical and random (equidistant) electrode placement.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Zhang, Yiling": {
       "orcid": "0000-0001-7739-2725",
@@ -47,6 +52,28 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "surface EMG"
+    },
+    {
+      "term": "gesture recognition"
+    },
+    {
+      "term": "electrode placement"
+    },
+    {
+      "term": "forearm"
+    },
+    {
+      "term": "hand gestures"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.34894/QRGIZQ",
@@ -69,14 +96,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "An electromyography database for determining optimal electrode placement for gesture recognition",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
     "emg"
   ],
-  "resource_type_specific": "EMG Dataset",
   "sizes": [
     "4.00 GB (613 files)"
   ],
@@ -85,34 +109,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "Raw continuous 8-channel forearm surface electromyography (sEMG) recordings from 62 healthy adults performing 14 hand gestures and functional grips with the non-dominant hand. Each participant was recorded under two electrode placement schemes, anatomical placement over eight named forearm muscles and an equidistant ring around the forearm circumference, to support determining optimal electrode placement for gesture recognition. The data are converted to BIDS-EMG in 24-bit BDF format at native hardware sampling rates, with no resampling or software filtering.",
-  "methods_description": "sEMG was recorded with four Delsys Trigno Quattro channels at 2000 Hz and four Delsys Trigno Avanti channels at 4000 Hz. Participants performed 14 gestures and grips with the non-dominant hand under anatomical and equidistant (random) electrode placements. Upstream signals in mV were converted to uV and stored as BDF files without filtering.",
-  "keywords": [
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "sEMG"
-    },
-    {
-      "term": "gesture recognition"
-    },
-    {
-      "term": "electrode placement"
-    },
-    {
-      "term": "forearm muscles"
-    },
-    {
-      "term": "hand gestures"
-    },
-    {
-      "term": "BIDS"
-    }
-  ],
-  "source_hash": "3430774f0ee05a7b218c9517f9fe980886f5e634cf62415ff55ed56b186b8c0f"
+  "source_hash": "d7b49b5034c0a7ece81c563b1f631cdcf9ac149e7f89057a49647e515763d29f"
 }
